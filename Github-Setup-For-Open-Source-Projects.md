@@ -15,7 +15,7 @@ Tokens are used to access the [Github API](https://docs.github.com/), and is use
 ```cmd
 setx REACT_APP_GITHUB_TOKEN "<GitHub personal access token>"
 ```
-What this command does is it creates an environment variable `REACT_APP_GITHUB_TOKEN` with your Github Access tokens. This will be permanent and can be used in all future build.
+ What this command does is it creates an environment variable `REACT_APP_GITHUB_TOKEN` with your Github Access tokens. This will be permanent and can be used in all future build.
 3. Finally, follow the other steps in ReadMe and then deploy it to Github or create production pages.
 ## On Mac/Linux
 1. Open a Terminal(Alt+Ctrl+T).
@@ -23,7 +23,7 @@ What this command does is it creates an environment variable `REACT_APP_GITHUB_T
 ```bash
 export REACT_APP_GITHUB_TOKEN="<GitHub personal access token>"
 ```
-This command sets the environment variable `REACT_APP_GITHUB_TOKEN` which is used while building the site.
+ This command sets the environment variable `REACT_APP_GITHUB_TOKEN` which is used while building the site.
 3. Finally, follow the other steps in ReadMe and then deploy it to Github or create production pages.
 
 Set `showGithubProfile` to true or false to show Contact Profile using Github, defaults to false. 
