@@ -30,5 +30,7 @@ Tokens are used to access the [Github API](https://docs.github.com/), and is use
 
 Set `showGithubProfile` to true or false to show Contact Profile using Github, defaults to false. 
 Note: Open Source Projects section only show pinned items of your Github. If you are seeing 
+
 ![empty-profile](https://i.imgur.com/Hj6mu1K.png) 
+
 Please follow this [Instructions](https://docs.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile).
