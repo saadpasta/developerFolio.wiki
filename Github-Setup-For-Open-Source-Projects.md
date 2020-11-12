@@ -33,4 +33,4 @@ Note: Open Source Projects section only show pinned items of your Github. If you
 
 ![empty-profile](https://i.imgur.com/Hj6mu1K.png) 
 
-Please follow this [Instructions](https://docs.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile).
+Please follow these [instructions](https://docs.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile) to select which repositories to pin on your profile.
