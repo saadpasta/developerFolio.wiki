@@ -12,29 +12,30 @@ Tokens are used to access the [Github API](https://docs.github.com/), and is use
 ## On Windows (Using Command Prompt(aka cmd) or Powershell)
 1. Open a command prompt windows(&#8862; Win+R; type cmd and enter) 
 2. Type the below command replacing `<GitHub personal access token>` with your Access token which you got from Github. 
- ```cmd
-  setx REACT_APP_GITHUB_TOKEN "<GitHub personal access token>"
- ```
- What this command does is it creates an environment variable `REACT_APP_GITHUB_TOKEN` with your Github Access tokens. This will be permanent and can be used in all future build.
+   ```cmd
+    setx REACT_APP_GITHUB_TOKEN "<GitHub personal access token>"
+   ```
+   What this command does is it creates an environment variable `REACT_APP_GITHUB_TOKEN` with your Github Access tokens. This will be permanent and can be used in all future build.
+
 3. Then create another environment variable `GITHUB_USERNAME` to point to your Github username.
- ```cmd
-  setx GITHUB_USERNAME "<Your Github Username>"
- ```
+   ```cmd
+    setx GITHUB_USERNAME "<Your Github Username>"
+   ```
 4. Finally, follow the other steps in ReadMe and then deploy it to Github or create production pages.
 
 
 ## On Mac/Linux
 1. Open a Terminal(Alt+Ctrl+T).
 2. Type the below command replacing `<GitHub personal access token>` with your Access token which you got from Github. 
- ```bash
-  export REACT_APP_GITHUB_TOKEN="<GitHub personal access token>"
- ```
- This command sets the environment variable `REACT_APP_GITHUB_TOKEN` which is used while building the site.
+   ```bash
+   export REACT_APP_GITHUB_TOKEN="<GitHub personal access token>"
+   ```
+   This command sets the environment variable `REACT_APP_GITHUB_TOKEN` which is used while building the site.
 
 3. Then create another environment variable `GITHUB_USERNAME` to point to your Github username.
- ```bash
-  export GITHUB_USERNAME="<GitHub username>"
- ```
+   ```bash
+    export GITHUB_USERNAME="<GitHub username>"
+   ```
 4. Finally, follow the other steps in ReadMe and then deploy it to Github or create production pages.
 
 Set `showGithubProfile` to true or false to show Contact Profile using Github, defaults to false. 
